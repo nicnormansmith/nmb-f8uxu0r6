@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:47:36 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:41:04 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Contrarius Global Equity Fund: Q2 2026 commentary</title>
+      <itunes:title>Contrarius Global Equity Fund: Q2 2026 commentary</itunes:title>
+      <description>&lt;p&gt;Contrarius Global Equity Fund: Q2 2026 commentary.&lt;/p&gt;&lt;p&gt;The Contrarius Global Equity Fund's quarterly commentary, read in full with the legal notices removed and the tables summarised in a short spoken section. Inside: the fund's numbers and positioning; a deep dive on Sony, covering film, music, PlayStation and image sensors; and why Contrarius sees Sony as both AI proof and an AI winner. Figures as at 30 June 2026. Publisher: Contrarius, Jersey. Voiced by Eve.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Contrarius Global Equity Fund, Quarterly Commentary (PDF) (published as at 30 June 2026): &lt;a href="https://www.contrarius.com/Document/Get?doc=CGEIF%2F2026%2FQ2%2FQuarterly+Commentary"&gt;contrarius.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Contrarius Global Equity Fund: Q2 2026 commentary.&lt;/p&gt;&lt;p&gt;The Contrarius Global Equity Fund's quarterly commentary, read in full with the legal notices removed and the tables summarised in a short spoken section. Inside: the fund's numbers and positioning; a deep dive on Sony, covering film, music, PlayStation and image sensors; and why Contrarius sees Sony as both AI proof and an AI winner. Figures as at 30 June 2026. Publisher: Contrarius, Jersey. Voiced by Eve.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Contrarius Global Equity Fund, Quarterly Commentary (PDF) (published as at 30 June 2026): &lt;a href="https://www.contrarius.com/Document/Get?doc=CGEIF%2F2026%2FQ2%2FQuarterly+Commentary"&gt;contrarius.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-fund-contrarius-global-equity-2026-q2</guid>
+      <pubDate>Mon, 30 Nov 2026 21:41:04 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/fund-contrarius-global-equity-2026-q2.mp3" length="11178714" type="audio/mpeg" />
+      <itunes:duration>929</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Today in AI, Monday 30 November</title>
       <itunes:title>Today in AI, Monday 30 November</itunes:title>
