@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:41:13 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:47:36 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Today in AI, Monday 30 November</title>
+      <itunes:title>Today in AI, Monday 30 November</itunes:title>
+      <description>&lt;p&gt;Today in AI, Monday 30 November.&lt;/p&gt;&lt;p&gt;The day's AI news in about 4 minutes, voiced by Eve.&lt;/p&gt;&lt;li&gt;aws-quick ((Lead): Amazon, "AWS Quick: One AI workspace for work, starting on your PC", published 2026-11-30T08:01:16.041000+00:00 (meta:article:published_time). kind=news): &lt;a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"&gt;aboutamazon.com&lt;/a&gt;&lt;/li&gt;&lt;li&gt;bgov-preempt ((Legal AI): Bloomberg Government, "Democrats Push to Shield State AI Rules, Turning Tables on GOP", published 2026-11-30T10:00:13+00:00 (meta:article:published_time). kind=news): &lt;a href="https://news.bgov.com/bloomberg-government-news/democrats-push-to-shield-state-ai-rules-turning-tables-on-gop"&gt;news.bgov.com&lt;/a&gt;&lt;/li&gt;&lt;li&gt;aws-ri ((Before you go (ref)): Amazon Web Services, "AWS re:Invent 2026 Keynotes", published None (None). kind=reference): &lt;a href="https://aws.amazon.com/events/reinvent/sessions/keynotes/"&gt;aws.amazon.com&lt;/a&gt;&lt;/li&gt;&lt;li&gt;pony-cs ((In brief): Pony AI, "Pony AI Inc. Secures Regulatory Approval to Begin Robotaxi On-Road Testing in China's Changsha", published 2026-11-30T05:35:00-05:00 (manual snapshot (WebFetch)). kind=news): &lt;a href="https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-secures-regulatory-approval-begin-robotaxi-road"&gt;ir.pony.ai&lt;/a&gt;&lt;/li&gt;&lt;li&gt;tencent-hy3d ((In brief): Tencent, "Tencent Launches Hy3D 3.6 to Advance Professional 3D Asset Generation", published 2026-11-30T10:26:00+00:00 (meta:article:published_time). kind=news): &lt;a href="https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/"&gt;tencent.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Today in AI, Monday 30 November.&lt;/p&gt;&lt;p&gt;The day's AI news in about 4 minutes, voiced by Eve.&lt;/p&gt;&lt;li&gt;aws-quick ((Lead): Amazon, "AWS Quick: One AI workspace for work, starting on your PC", published 2026-11-30T08:01:16.041000+00:00 (meta:article:published_time). kind=news): &lt;a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"&gt;aboutamazon.com&lt;/a&gt;&lt;/li&gt;&lt;li&gt;bgov-preempt ((Legal AI): Bloomberg Government, "Democrats Push to Shield State AI Rules, Turning Tables on GOP", published 2026-11-30T10:00:13+00:00 (meta:article:published_time). kind=news): &lt;a href="https://news.bgov.com/bloomberg-government-news/democrats-push-to-shield-state-ai-rules-turning-tables-on-gop"&gt;news.bgov.com&lt;/a&gt;&lt;/li&gt;&lt;li&gt;aws-ri ((Before you go (ref)): Amazon Web Services, "AWS re:Invent 2026 Keynotes", published None (None). kind=reference): &lt;a href="https://aws.amazon.com/events/reinvent/sessions/keynotes/"&gt;aws.amazon.com&lt;/a&gt;&lt;/li&gt;&lt;li&gt;pony-cs ((In brief): Pony AI, "Pony AI Inc. Secures Regulatory Approval to Begin Robotaxi On-Road Testing in China's Changsha", published 2026-11-30T05:35:00-05:00 (manual snapshot (WebFetch)). kind=news): &lt;a href="https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-secures-regulatory-approval-begin-robotaxi-road"&gt;ir.pony.ai&lt;/a&gt;&lt;/li&gt;&lt;li&gt;tencent-hy3d ((In brief): Tencent, "Tencent Launches Hy3D 3.6 to Advance Professional 3D Asset Generation", published 2026-11-30T10:26:00+00:00 (meta:article:published_time). kind=news): &lt;a href="https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/"&gt;tencent.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-today-in-ai-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 15:47:36 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/today-in-ai-2026-11-30.mp3" length="2882381" type="audio/mpeg" />
+      <itunes:duration>237</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Nic's Morning Brief — Monday 30 November 2026</title>
       <itunes:title>Nic's Morning Brief — Monday 30 November 2026</itunes:title>
