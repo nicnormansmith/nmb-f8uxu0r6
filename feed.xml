@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:00:48 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:11:47 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Contrarius Global Equity Fund: Q4 2025 commentary</title>
+      <itunes:title>Contrarius Global Equity Fund: Q4 2025 commentary</itunes:title>
+      <description>&lt;p&gt;Contrarius Global Equity Fund: Q4 2025 commentary.&lt;/p&gt;&lt;p&gt;The Contrarius Global Equity Fund's quarterly commentary, read in full with the legal notices removed and the tables summarised in a short spoken section. Inside: the fund's numbers and positioning, including a 54.4 per cent calendar 2025; how Contrarius sorts shares into A-I winners, A-I proof and A-I threatened; and a deep dive on EchoStar and its stake in SpaceX, with Tesla named as another high-conviction A-I winner. Figures as at 31 December 2025. Publisher: Contrarius, Jersey. Voiced by Eve.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Contrarius Global Equity Fund, Quarterly Commentary (PDF) (published as at 31 December 2025): &lt;a href="https://www.contrarius.com/Document/Get?doc=CGEIF%2F2025%2FQ4%2FQuarterly+Commentary"&gt;contrarius.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Contrarius Global Equity Fund: Q4 2025 commentary.&lt;/p&gt;&lt;p&gt;The Contrarius Global Equity Fund's quarterly commentary, read in full with the legal notices removed and the tables summarised in a short spoken section. Inside: the fund's numbers and positioning, including a 54.4 per cent calendar 2025; how Contrarius sorts shares into A-I winners, A-I proof and A-I threatened; and a deep dive on EchoStar and its stake in SpaceX, with Tesla named as another high-conviction A-I winner. Figures as at 31 December 2025. Publisher: Contrarius, Jersey. Voiced by Eve.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Contrarius Global Equity Fund, Quarterly Commentary (PDF) (published as at 31 December 2025): &lt;a href="https://www.contrarius.com/Document/Get?doc=CGEIF%2F2025%2FQ4%2FQuarterly+Commentary"&gt;contrarius.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-fund-contrarius-global-equity-2025-q4</guid>
+      <pubDate>Tue, 01 Dec 2026 04:11:47 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/fund-contrarius-global-equity-2025-q4.mp3" length="14157614" type="audio/mpeg" />
+      <itunes:duration>1177</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Contrarius Global Equity Fund: Q3 2026 commentary</title>
       <itunes:title>Contrarius Global Equity Fund: Q3 2026 commentary</itunes:title>
