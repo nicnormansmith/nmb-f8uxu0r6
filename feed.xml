@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:32:02 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:32:19 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Agentic Finance: Aprio, managing AI agents like new hires</title>
+      <itunes:title>Agentic Finance: Aprio, managing AI agents like new hires</itunes:title>
+      <description>&lt;p&gt;Agentic Finance: Aprio, managing AI agents like new hires.&lt;/p&gt;&lt;p&gt;Aprio's guide to managing AI agents like new hires: how much access to give, which tasks to start with, who reviews the work, and how an agent earns more responsibility, with a three-step pilot.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.aprio.com/ko/insights-events/how-to-manage-ai-agents-in-your-finance-and-accounting-teams-ins-article-tech/"&gt;aprio.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How To Manage AI Agents in Your Finance and Accounting Teams ((Aprio, 10 December 2026)): &lt;a href="https://www.aprio.com/ko/insights-events/how-to-manage-ai-agents-in-your-finance-and-accounting-teams-ins-article-tech/"&gt;aprio.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Agentic Finance: Aprio, managing AI agents like new hires.&lt;/p&gt;&lt;p&gt;Aprio's guide to managing AI agents like new hires: how much access to give, which tasks to start with, who reviews the work, and how an agent earns more responsibility, with a three-step pilot.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.aprio.com/ko/insights-events/how-to-manage-ai-agents-in-your-finance-and-accounting-teams-ins-article-tech/"&gt;aprio.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How To Manage AI Agents in Your Finance and Accounting Teams ((Aprio, 10 December 2026)): &lt;a href="https://www.aprio.com/ko/insights-events/how-to-manage-ai-agents-in-your-finance-and-accounting-teams-ins-article-tech/"&gt;aprio.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-agentic-finance-2026-12-14-aprio</guid>
+      <pubDate>Mon, 14 Dec 2026 20:32:19 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/agentic-finance-2026-12-14-aprio.mp3" length="5691093" type="audio/mpeg" />
+      <itunes:duration>471</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Agentic Finance: ACCA, The agentic shift</title>
       <itunes:title>Agentic Finance: ACCA, The agentic shift</itunes:title>
