@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:32:19 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:32:34 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Agentic Finance: Workday, scaling AI without losing control</title>
+      <itunes:title>Agentic Finance: Workday, scaling AI without losing control</itunes:title>
+      <description>&lt;p&gt;Agentic Finance: Workday, scaling AI without losing control.&lt;/p&gt;&lt;p&gt;A Workday perspectives article by The Hackett Group's Bryan DeGraw: how AI errors differ from human errors, three tiers of agent autonomy, deterministic controls, turning humans in the loop into supervisors, and the metrics that show controls are working.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.workday.com/en-us/perspectives/finance/ai-autonomy-finance-controls.html"&gt;workday.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How CFOs Can Scale AI Without Losing Control ((Workday (perspectives article by The Hackett Group), 8 December 2026)): &lt;a href="https://www.workday.com/en-us/perspectives/finance/ai-autonomy-finance-controls.html"&gt;workday.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Agentic Finance: Workday, scaling AI without losing control.&lt;/p&gt;&lt;p&gt;A Workday perspectives article by The Hackett Group's Bryan DeGraw: how AI errors differ from human errors, three tiers of agent autonomy, deterministic controls, turning humans in the loop into supervisors, and the metrics that show controls are working.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.workday.com/en-us/perspectives/finance/ai-autonomy-finance-controls.html"&gt;workday.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How CFOs Can Scale AI Without Losing Control ((Workday (perspectives article by The Hackett Group), 8 December 2026)): &lt;a href="https://www.workday.com/en-us/perspectives/finance/ai-autonomy-finance-controls.html"&gt;workday.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-agentic-finance-2026-12-14-workday</guid>
+      <pubDate>Mon, 14 Dec 2026 20:32:34 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/agentic-finance-2026-12-14-workday.mp3" length="6152209" type="audio/mpeg" />
+      <itunes:duration>509</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Agentic Finance: Aprio, managing AI agents like new hires</title>
       <itunes:title>Agentic Finance: Aprio, managing AI agents like new hires</itunes:title>
