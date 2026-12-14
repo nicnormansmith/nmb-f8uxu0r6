@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:32:34 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:32:47 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Agentic Finance: Bain, the CFO's 2027 agenda</title>
+      <itunes:title>Agentic Finance: Bain, the CFO's 2027 agenda</itunes:title>
+      <description>&lt;p&gt;Agentic Finance: Bain, the CFO's 2027 agenda.&lt;/p&gt;&lt;p&gt;Bain's Michael Heric on five questions for CFOs in 2027: managing agents at scale, proving AI value within 90 days, the CFO as steward of value creation, rethinking the annual plan, and what finance should stop doing.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.bain.com/how-we-help/the-cfos-2027-agenda-what-changes-now/"&gt;bain.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The CFO's 2027 Agenda: What Changes Now ((Bain &amp;amp; Company, 11 December 2026 (page publish_date metadata))): &lt;a href="https://www.bain.com/how-we-help/the-cfos-2027-agenda-what-changes-now/"&gt;bain.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Agentic Finance: Bain, the CFO's 2027 agenda.&lt;/p&gt;&lt;p&gt;Bain's Michael Heric on five questions for CFOs in 2027: managing agents at scale, proving AI value within 90 days, the CFO as steward of value creation, rethinking the annual plan, and what finance should stop doing.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.bain.com/how-we-help/the-cfos-2027-agenda-what-changes-now/"&gt;bain.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The CFO's 2027 Agenda: What Changes Now ((Bain &amp;amp; Company, 11 December 2026 (page publish_date metadata))): &lt;a href="https://www.bain.com/how-we-help/the-cfos-2027-agenda-what-changes-now/"&gt;bain.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-agentic-finance-2026-12-14-bain</guid>
+      <pubDate>Mon, 14 Dec 2026 20:32:47 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/agentic-finance-2026-12-14-bain.mp3" length="4798006" type="audio/mpeg" />
+      <itunes:duration>397</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Agentic Finance: Workday, scaling AI without losing control</title>
       <itunes:title>Agentic Finance: Workday, scaling AI without losing control</itunes:title>
