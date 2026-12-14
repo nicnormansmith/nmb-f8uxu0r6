@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:32:47 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:33:03 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Agentic Finance: Aleph, 3 humans, 97 agents</title>
+      <itunes:title>Agentic Finance: Aleph, 3 humans, 97 agents</itunes:title>
+      <description>&lt;p&gt;Agentic Finance: Aleph, 3 humans, 97 agents.&lt;/p&gt;&lt;p&gt;Aleph's write-up of its webinar on running finance with AI agents: org charts, a budget per agent, giving an agent a job, sign-off, and which data an agent may see, with the Bain survey figures it cites.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.getaleph.com/blog/ai-agent-management-finance"&gt;getaleph.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Three humans, 97 agents, one finance team (URL slug: ai-agent-management-finance) ((Aleph (company blog), 8 December 2026 (page datePublished metadata; modified 9 December 2026))): &lt;a href="https://www.getaleph.com/blog/ai-agent-management-finance"&gt;getaleph.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Agentic Finance: Aleph, 3 humans, 97 agents.&lt;/p&gt;&lt;p&gt;Aleph's write-up of its webinar on running finance with AI agents: org charts, a budget per agent, giving an agent a job, sign-off, and which data an agent may see, with the Bain survey figures it cites.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.getaleph.com/blog/ai-agent-management-finance"&gt;getaleph.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Three humans, 97 agents, one finance team (URL slug: ai-agent-management-finance) ((Aleph (company blog), 8 December 2026 (page datePublished metadata; modified 9 December 2026))): &lt;a href="https://www.getaleph.com/blog/ai-agent-management-finance"&gt;getaleph.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-agentic-finance-2026-12-14-aleph</guid>
+      <pubDate>Mon, 14 Dec 2026 20:33:03 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/agentic-finance-2026-12-14-aleph.mp3" length="6261593" type="audio/mpeg" />
+      <itunes:duration>519</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Agentic Finance: Bain, the CFO's 2027 agenda</title>
       <itunes:title>Agentic Finance: Bain, the CFO's 2027 agenda</itunes:title>
