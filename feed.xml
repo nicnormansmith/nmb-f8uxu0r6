@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:31:15 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:32:02 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Agentic Finance: ACCA, The agentic shift</title>
+      <itunes:title>Agentic Finance: ACCA, The agentic shift</itunes:title>
+      <description>&lt;p&gt;Agentic Finance: ACCA, The agentic shift.&lt;/p&gt;&lt;p&gt;ACCA's report on agentic AI in finance and accountancy, in eight parts: what agentic AI is, where it falls short, where it delivers value, where to deploy it, context and engineering, risks including agents as attack targets, how work changes, and the recommendations.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2026/the-agentic-shift-report.pdf"&gt;accaglobal.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The agentic shift: Putting human judgement ahead of AI autonomy in finance and accountancy ((ACCA (Association of Chartered Certified Accountants), 2026 (no day shown; PDF file created 1 December 2026))): &lt;a href="https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2026/the-agentic-shift-report.pdf"&gt;accaglobal.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Agentic Finance: ACCA, The agentic shift.&lt;/p&gt;&lt;p&gt;ACCA's report on agentic AI in finance and accountancy, in eight parts: what agentic AI is, where it falls short, where it delivers value, where to deploy it, context and engineering, risks including agents as attack targets, how work changes, and the recommendations.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2026/the-agentic-shift-report.pdf"&gt;accaglobal.com&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The agentic shift: Putting human judgement ahead of AI autonomy in finance and accountancy ((ACCA (Association of Chartered Certified Accountants), 2026 (no day shown; PDF file created 1 December 2026))): &lt;a href="https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2026/the-agentic-shift-report.pdf"&gt;accaglobal.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-agentic-finance-2026-12-14-acca</guid>
+      <pubDate>Mon, 14 Dec 2026 20:32:02 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/agentic-finance-2026-12-14-acca.mp3" length="21048568" type="audio/mpeg" />
+      <itunes:duration>1751</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Agentic Finance: One CFO's AI-agent back office</title>
       <itunes:title>Agentic Finance: One CFO's AI-agent back office</itunes:title>
