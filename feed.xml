@@ -6,7 +6,7 @@
     <atom:link href="https://nicnormansmith.github.io/nmb-f8uxu0r6/feed.xml" rel="self" type="application/rss+xml" />
     <description>Nic's private briefing room: the daily Morning Brief (sport, business and tech), the weekday Today in AI, and results and budget specials, each written fresh with a linked, dated source for every story.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:46:57 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:31:15 +0200</lastBuildDate>
     <image>
       <url>https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg</url>
       <title>The Briefing Room</title>
@@ -23,6 +23,19 @@
     <itunes:private>yes</itunes:private>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Agentic Finance: One CFO's AI-agent back office</title>
+      <itunes:title>Agentic Finance: One CFO's AI-agent back office</itunes:title>
+      <description>&lt;p&gt;Agentic Finance: One CFO's AI-agent back office.&lt;/p&gt;&lt;p&gt;AccountingWEB's interview with Dura Software CFO Sloan Session, who says he cut back-office running costs by more than 70 per cent in 18 months with AI agents: where he started, how the team got on board, the cash-matching agent a senior accountant built, and the human review that stays.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.accountingweb.co.uk/tech/accounting-software/how-one-cfo-rebuilt-his-back-office-around-ai-agents"&gt;accountingweb.co.uk&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How one CFO rebuilt his back office around AI agents ((AccountingWEB, 11 November 2026 (date shown on the page; the request said 27 October 2026))): &lt;a href="https://www.accountingweb.co.uk/tech/accounting-software/how-one-cfo-rebuilt-his-back-office-around-ai-agents"&gt;accountingweb.co.uk&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;Agentic Finance: One CFO's AI-agent back office.&lt;/p&gt;&lt;p&gt;AccountingWEB's interview with Dura Software CFO Sloan Session, who says he cut back-office running costs by more than 70 per cent in 18 months with AI agents: where he started, how the team got on board, the cash-matching agent a senior accountant built, and the human review that stays.&lt;/p&gt;&lt;li&gt;URL:: &lt;a href="https://www.accountingweb.co.uk/tech/accounting-software/how-one-cfo-rebuilt-his-back-office-around-ai-agents"&gt;accountingweb.co.uk&lt;/a&gt;&lt;/li&gt;&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How one CFO rebuilt his back office around AI agents ((AccountingWEB, 11 November 2026 (date shown on the page; the request said 27 October 2026))): &lt;a href="https://www.accountingweb.co.uk/tech/accounting-software/how-one-cfo-rebuilt-his-back-office-around-ai-agents"&gt;accountingweb.co.uk&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <guid isPermaLink="false">nics-morning-brief-agentic-finance-2026-12-14-accountingweb</guid>
+      <pubDate>Mon, 14 Dec 2026 20:31:15 +0200</pubDate>
+      <enclosure url="https://nicnormansmith.github.io/nmb-f8uxu0r6/episodes/agentic-finance-2026-12-14-accountingweb.mp3" length="5925872" type="audio/mpeg" />
+      <itunes:duration>491</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nicnormansmith.github.io/nmb-f8uxu0r6/cover.jpg" />
+    </item>
     <item>
       <title>Today in AI, Monday 14 December</title>
       <itunes:title>Today in AI, Monday 14 December</itunes:title>
